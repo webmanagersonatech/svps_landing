@@ -342,12 +342,32 @@ const NewsEventsComponent = ({
                                                         </div>
                                                     </div>
 
-                                                    {/* TITLE */}
-                                                    <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 via-black/50 to-transparent p-4 translate-y-full group-hover:translate-y-0 transition-transform duration-300">
-                                                        <h4 className="text-sm font-bold text-white text-center">
-                                                            {item.title}
-                                                        </h4>
-                                                    </div>
+                                                 {/* TITLE */}
+<div
+    className="
+        absolute bottom-0 left-0 right-0
+        bg-gradient-to-t from-black/85 via-black/55 to-transparent
+        px-2 pt-6 pb-2
+        sm:px-3 sm:pt-8 sm:pb-3
+        md:px-4 md:pt-10 md:pb-4
+        translate-y-full group-hover:translate-y-0
+        [@media(hover:none)]:translate-y-0
+        transition-transform duration-300
+    "
+>
+    <h4
+        className="
+            text-white text-center font-bold
+            text-[10px] leading-snug
+            sm:text-xs
+            md:text-sm
+            lg:text-base
+            line-clamp-2 break-words
+        "
+    >
+        {item.title}
+    </h4>
+</div>
 
                                                     {/* OVERLAY */}
                                                     <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>

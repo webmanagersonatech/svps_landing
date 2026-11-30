@@ -139,14 +139,19 @@ const StudentAchievements = () => {
                         </div>
                     </div>
 
+
                     {/* ---------- Ribbon ---------- */}
                     <div className="absolute left-0 top-0 z-30">
-                        <div className="relative bg-primary text-white pl-5 pr-8 py-2 shadow-xl">
-                            <div className="absolute top-0 -right-5 w-0 h-0 border-t-[22px] border-b-[22px] border-l-[20px] border-t-transparent border-b-transparent border-l-primary" />
-                            <div className="flex items-center gap-3">
-                                <div className="text-white font-black text-base leading-none"><svg
+                        <div className="relative bg-primary text-white flex items-center h-6 pl-2 pr-3 md:h-11 md:pl-5 md:pr-8 shadow-xl">
+                            {/* arrow tip: border sizes = half of ribbon height */}
+                            <div className="absolute top-0 -right-2 md:-right-5 w-0 h-0
+            border-t-[12px] border-b-[12px] border-l-[8px]
+            md:border-t-[22px] md:border-b-[22px] md:border-l-[20px]
+            border-t-transparent border-b-transparent border-l-primary" />
+                            <div className="flex items-center gap-1.5 md:gap-3">
+                                <svg
                                     xmlns="http://www.w3.org/2000/svg"
-                                    className="w-6 h-6 text-white"
+                                    className="w-3 h-3 md:w-6 md:h-6 text-white shrink-0"
                                     fill="none"
                                     viewBox="0 0 24 24"
                                     stroke="currentColor"
@@ -162,10 +167,11 @@ const StudentAchievements = () => {
                                         strokeLinejoin="round"
                                         d="m12 7 1 2 2 .3-1.5 1.5.4 2.2-1.9-1-1.9 1 .4-2.2L9 9.3l2-.3 1-2Z"
                                     />
-                                </svg></div>
-                                <div className="w-[1px] h-5 bg-white/40" />
-                                <p className="text-[10px] sm:text-xs font-semibold uppercase tracking-[0.25em] whitespace-nowrap">
-                                    Students Achievements
+                                </svg>
+                                <div className="w-px h-3 md:h-5 bg-white/40" />
+                                <p className="text-[7px] sm:text-[9px] md:text-xs font-semibold uppercase tracking-[0.1em] md:tracking-[0.25em] whitespace-nowrap leading-none">
+                                    <span className="md:hidden">Achievements</span>
+                                    <span className="hidden md:inline">Students Achievements</span>
                                 </p>
                             </div>
                         </div>
@@ -197,7 +203,7 @@ const StudentAchievements = () => {
                                     <h3 className="text-[#10294d] font-serif text-lg sm:text-xl md:text-2xl uppercase tracking-[1.5px] font-semibold leading-tight">
                                         {item.studentName}
                                     </h3>
-                                    {(item.className ) && (
+                                    {(item.className) && (
                                         <p className="text-amber-600 uppercase tracking-[3px] text-[10px] sm:text-xs mt-1">
                                             {item.className}
                                         </p>
